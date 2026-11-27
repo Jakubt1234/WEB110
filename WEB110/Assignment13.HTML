@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Internet Fundamentals: Databases Summary</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.6;
+      max-width: 40rem;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    h1 { font-size: 1.8rem; line-height: 1.2; }
+    .name-field { margin: 1rem 0 1.5rem; }
+    .name-field input {
+      font: inherit;
+      padding: 0.3rem 0.5rem;
+      width: 16rem;
+      max-width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <h1>Internet Fundamentals: Databases</h1>
+
+  <div class="name-field">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Jakub Tomaszewski">
+  </div>
+
+  <p>This lesson introduced me to the essential concepts behind databases. A database is an organized collection of data that is stored electronically so it can be easily accessed, managed, and updated. The software that does this work is called a database management system (DBMS), which sits between the user and the data and handles storing, retrieving, and securing information.</p>
+
+  <p>The most common type is the relational database, which organizes data into tables made of rows and columns. Each row is a record, and each column is a field. To keep tables organized, every table has a primary key, a unique identifier for each record, such as an employee ID. A foreign key is a field in one table that points to the primary key in another, which is how tables connect to each other. For example, a course table can store a lecturer’s ID to show who teaches it.</p>
+
+  <p>To work with relational data, I learned about SQL (Structured Query Language), the standard language for creating, reading, updating, and deleting data. A join is an SQL operation that combines rows from two or more tables based on related columns, letting me pull connected information together in one result. I also learned about database indexes, which work like the index of a book by helping the database find data faster without scanning every row.</p>
+
+  <p>Good database design matters too. An entity–relationship model is a diagram that maps out the things being stored (entities), their attributes, and how they relate to each other before the database is built. Normalization is the process of organizing tables to reduce duplicate data and prevent errors when information is updated.</p>
+
+  <p>Finally, I learned that not all databases are relational. NoSQL databases use more flexible formats and are often used for large amounts of changing or unstructured data.</p>
+</body>
+</html>
