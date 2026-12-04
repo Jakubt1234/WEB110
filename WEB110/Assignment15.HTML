@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>IT Careers Summary</title>
+</head>
+<body>
+
+<h1>Internet Fundamentals: IT Careers</h1>
+
+<label for="nameInput">Jakub Tomaszewski:</label>
+<input type="text" id="nameInput">
+<button onclick="addName()">Add Name</button>
+
+<h3 id="byline"></h3>
+
+<p>This lesson introduces careers in Information Technology (IT) and how to start and manage one. Its main goals are to identify job roles in the IT industry, including the responsibilities, tasks, and skills each one requires, and to learn how to manage career opportunities in the field.</p>
+
+<p>A career is a long-term path of work and growth rather than a single job, built through education, experience, and the choices you make over time. IT offers many paths, such as technical support, networking, software development, web development, database management, and cybersecurity. Each role calls for a mix of technical skills, like programming, networking, or security, and soft skills, like communication, problem-solving, and teamwork.</p>
+
+<p>Finding a job is a process. You figure out which roles fit your interests and skills, look for openings through job boards, company websites, networking, and referrals, and then apply and interview. Persistence and organization matter, since it often takes many applications to land a position.</p>
+
+<p>A résumé is your main marketing tool. It should be short, clear, and tailored to each job, highlighting relevant skills, education, certifications, projects, and experience. Employers often scan résumés quickly, so clean formatting and action-focused wording help you stand out.</p>
+
+<p>The Bureau of Labor Statistics reading shows that computer and IT careers cover many different occupations. It gives details on job duties, required education, pay, and job outlook, which helps people make informed career decisions.</p>
+
+<p>Overall, success in IT comes from researching different roles before choosing a path, building both technical and soft skills, and continuing to learn through certifications, projects, and hands-on experience. A strong résumé and an active job search then help you take advantage of the opportunities you find.</p>
+
+<script>
+function addName() {
+  var name = document.getElementById("nameInput").value;
+  if (name === "") {
+    document.getElementById("byline").textContent = "Please type your name first.";
+  } else {
+    document.getElementById("byline").textContent = "Summary by " + name;
+  }
+}
+</script>
+
+</body>
+</html>
